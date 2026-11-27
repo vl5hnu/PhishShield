@@ -106,10 +106,7 @@ It then generates a **Risk Score** and classifies the URL as:
 **Chaitanya Kohakade**
 
 GitHub:
-https://github.com/chaitanyakohakade09-cell
-
-Project Repository:
-https://github.com/chaitanyakohakade09-cell/PhishShield
+https://github.com/vl5hnu/PhisShield/
 
 ## 📄 License
 
