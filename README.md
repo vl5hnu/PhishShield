@@ -103,7 +103,7 @@ It then generates a **Risk Score** and classifies the URL as:
 
 ## 👨‍💻 Author
 
-**Chaitanya Kohakade**
+**Vishnu Jaybhaye**
 
 GitHub:
 https://github.com/vl5hnu/PhisShield/
