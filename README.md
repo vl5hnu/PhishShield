@@ -50,7 +50,7 @@ PhishShield/
 1. Clone the repository
 
 ```bash
-git clone https://github.com/chaitanyakohakade09-cell/PhishShield.git
+git clone https://github.com/vl5hnu/PhishShield.git
 ```
 
 2. Open the project folder
